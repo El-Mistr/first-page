@@ -7,33 +7,51 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Моя первая суета :)</h1>
-<p>ПРОБНИК</p>
-<div class="card">
-    <button id="progress-btn">Отметить прогресс</button>
-    <p id="status-text">Статус в прогрессе</p>
-    <p id="click-counter">Нажатий: 0</p>
-    <button id="reset-btn">Сбросить</button>
-</div>
+    <div class="layout">
+        <aside class="sidebar sidebar-left">
+            <h3>Навигация</h3>
+            <ul>
+                <li><a href="#progress-card">Прогресс</a></li>
+                <li><a href="#done-list">Я уже сделал</a></li>
+                <li><a href="#plan-list">В планах</a></li>
+            </ul>
+        </aside>
 
-<div class="media">
-    <img src="max.jpg" alt="Баннер первого дня обучения фронтенду" class="preview-img">
-</div>
-<h2>Я уже сделал:</h2>
-<ul>
-    <li>Настроил VS Code и Git</li>
-    <li>Загрузил код на GitHub</li>
-    <li>Опубликовал сайт через GitHub Pages</li>
-</ul>
-<h3>Я планирую сделать:</h3>
-<ul>
-    <li>Пройти еще раз практику по командам</li>
-    <li>Немного посамовльничать</li>
-    <li>Проверить что выйдет</li>
-</ul>
-<p>
-    <a href="https://github.com/El-Mistr/first-page" target="_blank">Открыть репозиторий на GitHub</a>
-</p>
-<script src="script.js"></script>
+        <main class="main-content">
+            <h1>Привет, фронтенд!</h1>
+            <p>Мой первый сайт</p>
+
+            <div class="card" id="progress-card">
+                <button id="progress-btn">отметить прогресс</button>
+                <p id="status-text">Статус в процессе</p>
+                <p id="click-counter">Нажатий: 0</p>
+                <button id="reset-btn">Сбросить</button>
+            </div>
+
+            <div class="media">
+                <img src="max.jpg" alt="Баннер первого дня обучения фронтенду" class="preview-img">
+            </div>
+
+            <h2 id="done-list">Я уже сделал</h2>
+            <ul>
+                <li>Настроил VS Code и Git</li>
+                <li>Загрузил код на GitHub</li>
+                <li>Опубликовал сайт через GitHub Pages</li>
+            </ul>
+                <h2 id="plan-list">Я планирую сделать:</h2>
+            <ul>
+                <li>Пройти еще раз практику по командам</li>
+                <li>Попрактиковать Js и localStorege</li>
+                <li>Проверить что выйдет</li>
+            </ul>
+        </main>
+
+        <aside class="sidebar sidebar-right">
+            <h3>Шпаргалка</h3>
+            <p><strong>Git:</strong> add / commit / push</p>
+            <p><strong>Фокус:</strong> сначала логика, потом детали</p>
+        </aside>
+    </div>   
+    <script src="script.js"></script> 
 </body>
 </html>

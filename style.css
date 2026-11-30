@@ -1,11 +1,10 @@
 body {font-family: Arial, sans-serif;
 background-color: #040200;
 color: #cc7a00;
-max-width: 680px;
-margin: 40px auto;
-padding: 24px;
+margin: 0;
+padding: 0;
 line-height: 1.6;
-;}
+}
 .card {
     background-color: #000000;
     color: #ff9800;
@@ -24,8 +23,8 @@ button{
 }
 .preview-img {
     display: block;
-    width: 720px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 320px;
     height: auto;
     border-radius: 8px;
     border: 1px solid #ff9800;
@@ -33,4 +32,37 @@ button{
 a{
     color: #f7ce02;
     font-weight: bold;
+}
+
+.layout {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    border: 1px solid #ff9800;
+    border-radius: 8px;
+    padding: 14px;
+    background-color: #161616;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
 }
