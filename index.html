@@ -7,6 +7,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a href="#" class="site-logo">Мой путь по фронтенду</a>
+            <nav class="site-nav">
+                <a href="#progress-card">Прогресс</a>
+                <a href="#done-list">Сделано</a>
+                <a href="#plan-list">Планы</a>
+            </nav>
+        </div>
+    </header>
     <div class="layout">
         <aside class="sidebar sidebar-left">
             <h3>Навигация</h3>
@@ -33,21 +43,30 @@
             </div>
 
             <div class="media">
-                <img src="max.jpg" alt="Баннер первого дня обучения фронтенду" class="preview-img">
+                <img src="img/max.jpg" alt="Баннер НАЙС" class="preview-img">
+                <img src="img/pav.jpg" alt="Тут должен быть повиан" class="preview-img">
             </div>
 
+            <div class="cards-row">
+                <selection class="card">
             <h2 id="done-list">Я уже сделал</h2>
             <ul>
+                
                 <li>Настроил VS Code и Git</li>
                 <li>Загрузил код на GitHub</li>
                 <li>Опубликовал сайт через GitHub Pages</li>
             </ul>
+            </selection>
+
+            <selection class="card">
                 <h2 id="plan-list">Я планирую сделать:</h2>
             <ul>
                 <li>Пройти еще раз практику по командам</li>
                 <li>Попрактиковать Js и localStorege</li>
                 <li>Проверить что выйдет</li>
             </ul>
+            </selection>
+            </div>
         </main>
 
         <aside class="sidebar sidebar-right">
