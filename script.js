@@ -54,4 +54,33 @@ goalForm.addEventListener('submit', function(event) {
         goalInput.value = '' //очищаем поле ввода
         renderUI(); // перерисовуем интерфейс под новую цель
     }
-});
+    });
+
+    const btn = document.querySelector('#status-btn');
+    const daystatusText = document.querySelector('#status-text');
+
+    let isDone = false
+
+    btn.addEventListener('click', () => {
+        isDone = !isDone;
+
+        if (isDone) {
+            daystatusText.textContent = 'Статус: практика пошла бодро!';
+            btn.textContent = ' Сбросить отметку';
+        } else {
+            daystatusText.textContent = 'Статус: пока не отмечено';
+            btn.textContent = 'Отметить день';
+        }
+    });
+
+    const clockEl = document.querySelector('#clock');
+
+    function updateClock() {
+        const now = new Date();
+        clockEl.textContent = 'Время: ' + now.toLocaleTimeString('ru-RU');
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+
+

@@ -128,3 +128,18 @@ a{
     border-radius: 8px;
     border: 1px solid #ff9800;
 }
+
+.media-link {
+    box-sizing: border-box;
+    flex: 1 1 50%;
+    min-width: 0;
+    min-width: calc(50%-10px);
+    display: block;
+    text-decoration: none;
+}
+
+.media-link .preview-img {
+    max-width: 100%;
+    height:  220px;
+    object-fit: cover;
+}
